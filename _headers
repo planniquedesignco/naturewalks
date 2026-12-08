@@ -1,0 +1,23 @@
+/admin
+  Cache-Control: no-store
+/admin.html
+  Cache-Control: no-store
+
+/admin-v8.css
+  Cache-Control: no-cache
+/admin-v8.js
+  Cache-Control: no-cache
+
+/admin-v9.css
+  Cache-Control: no-cache
+/admin-v9.js
+  Cache-Control: no-cache
+
+/admin-v10.css
+  Cache-Control: no-cache
+/admin-v10.js
+  Cache-Control: no-cache
+/admin-v11.css
+  Cache-Control: no-cache
+/admin-v11.js
+  Cache-Control: no-cache
