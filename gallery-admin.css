@@ -1,0 +1,26 @@
+/* V66 gallery management — follows NatureWalks admin styling. */
+.ga-heading,.ga-toolbar,.ga-actions,.ga-card-foot,.ga-move{display:flex;align-items:center;gap:12px}
+.ga-heading,.ga-toolbar,.ga-card-foot{justify-content:space-between}
+.ga-heading{margin-bottom:18px;flex-wrap:wrap}
+.ga-heading h2{margin:0}.ga-heading p{margin:4px 0;color:#64766b}
+.ga-live{font-size:13px;font-weight:650;color:#315943}
+.ga-toolbar{padding:16px 18px;background:#fff;border:1px solid #dce3db;border-radius:12px;flex-wrap:wrap}
+.ga-toolbar strong{font-size:27px;font-weight:650}.ga-toolbar small{display:block;font-size:12px;color:#64766b}
+.ga-actions{flex-wrap:wrap}.ga-actions button,.ga-upload{min-height:44px;padding:10px 16px}
+.ga-upload{position:relative;display:inline-flex;gap:8px;align-items:center;justify-content:center;background:#dcebc2;color:#19392b;font-weight:650;border-radius:8px;cursor:pointer}
+.ga-upload input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.ga-upload:focus-within{outline:2px solid #315943;outline-offset:2px}
+.ga-disabled,.ga-actions button:disabled,.ga-move button:disabled{opacity:.45;cursor:not-allowed}
+.ga-hint{font-size:13px;color:#64766b;line-height:1.6;margin:14px 0 0}.ga-status{min-height:1.4em;margin:10px 0 14px;font-size:13px;color:#315943;overflow-wrap:anywhere}.ga-status.ga-error{color:#a32d2d}
+.ga-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
+.ga-card{min-width:0;border:1px solid #dce3db;border-radius:12px;background:white;overflow:hidden;transition:box-shadow .15s}
+.ga-card[draggable=true]{cursor:grab}.ga-card.ga-dragging{opacity:.55}.ga-card.ga-drop{box-shadow:0 0 0 3px #719b54}
+.ga-preview{display:block;aspect-ratio:4/3;background:#edf1e9;overflow:hidden}.ga-preview img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.ga-card-foot{padding:9px 10px;gap:6px}.ga-position{font-size:13px;font-weight:650;white-space:nowrap}.ga-move{gap:5px}
+.ga-move button{width:36px;height:36px;display:grid;place-items:center;border-radius:7px;padding:0;margin:0}
+.ga-remove{background:#fff1ef!important;color:#a32d2d!important;border:1px solid #eed3cf!important}
+.ga-empty{grid-column:1/-1;background:white;border:1px dashed #dce3db;border-radius:12px;text-align:center;padding:32px;color:#64766b}
+@media(max-width:760px){.ga-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,156px),1fr));gap:10px}.ga-card-foot{flex-direction:column;align-items:flex-start}.ga-move{width:100%;justify-content:space-between}.ga-move button{width:40px;height:40px}.ga-toolbar{padding:12px}.ga-actions{width:100%;gap:8px}.ga-actions button,.ga-upload{flex:1;white-space:nowrap;font-size:13px;padding:10px}.ga-heading{gap:8px}}
+
+/* Keep the live region available without reserving space when empty. */
+.ga-hint{margin-bottom:14px}.ga-status:empty{margin:0;min-height:0}
